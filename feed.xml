@@ -5,15 +5,8 @@
 <link>https://shray77.github.io/vetflu-site/</link>
 <description>Ежедневный индекс риска заноса высокопатогенного гриппа птиц по 4 флайвеям России: R = max(M, C, Z) × MW × MB × BP × WD × HG. События — смены фазы риска.</description>
 <language>ru</language>
-<lastBuildDate>Sun, 29 Nov 2026 11:25:03 GMT</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 12:52:34 GMT</lastBuildDate>
 <atom:link href="https://shray77.github.io/vetflu-site/feed.xml" rel="self" type="application/rss+xml" />
-<item>
-<title>Черном.: окно высокого риска → активный пролёт · R 71 (транзит)</title>
-<link>https://shray77.github.io/vetflu-site/</link>
-<guid isPermaLink="false">vetflu-2026-11-02-1p00gdt</guid>
-<pubDate>Mon, 02 Nov 2026 12:00:00 GMT</pubDate>
-<description>Черноморско-Средиземноморский: фаза риска сменилась с «окно высокого риска» на «активный пролёт». Разложение на 2026-11-02: M 91 · C 0 · Z 15 → канал «Транзит», MW 0.85 × MB 0.874 = R 71.</description>
-</item>
 <item>
 <title>Центр-Аз: окно высокого риска → активный пролёт · R 64 (транзит)</title>
 <link>https://shray77.github.io/vetflu-site/</link>
@@ -146,6 +139,13 @@
 <guid isPermaLink="false">vetflu-2026-11-27-s0dwx7</guid>
 <pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
 <description>Восточноазиатско-Австралазийский: фаза риска сменилась с «активный пролёт» на «умеренное движение». Разложение на 2026-11-27: M 38 · C 0 · Z 15 → канал «Транзит», MW 1.18 × MB 1 = R 44.</description>
+</item>
+<item>
+<title>Черном.: активный пролёт → окно высокого риска · R 80 (зимовки)</title>
+<link>https://shray77.github.io/vetflu-site/</link>
+<guid isPermaLink="false">vetflu-2026-11-30-17ohi7y</guid>
+<pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+<description>Черноморско-Средиземноморский: фаза риска сменилась с «активный пролёт» на «окно высокого риска». Разложение на 2026-11-30: M 25 · C 0 · Z 73 → канал «Зимовки», MW 1.05 × MB 1 = R 80.</description>
 </item>
 </channel>
 </rss>
