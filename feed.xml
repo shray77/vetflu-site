@@ -5,15 +5,8 @@
 <link>https://shray77.github.io/vetflu-site/</link>
 <description>Ежедневный индекс риска заноса высокопатогенного гриппа птиц по 4 флайвеям России: R = max(M, C, Z) × MW × MB × BP × WD × HG. События — смены фазы риска.</description>
 <language>ru</language>
-<lastBuildDate>Mon, 07 Dec 2026 12:35:08 GMT</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 13:53:58 GMT</lastBuildDate>
 <atom:link href="https://shray77.github.io/vetflu-site/feed.xml" rel="self" type="application/rss+xml" />
-<item>
-<title>В-Атл: активный пролёт → окно высокого риска · R 75 (транзит)</title>
-<link>https://shray77.github.io/vetflu-site/</link>
-<guid isPermaLink="false">vetflu-2026-11-05-1k6sg4g</guid>
-<pubDate>Thu, 05 Nov 2026 12:00:00 GMT</pubDate>
-<description>Восточно-Атлантический: фаза риска сменилась с «активный пролёт» на «окно высокого риска». Разложение на 2026-11-05: M 56 · C 0 · Z 0 → канал «Транзит», MW 0.92 × MB 1.15 = R 75.</description>
-</item>
 <item>
 <title>В-Атл: окно высокого риска → активный пролёт · R 74 (транзит)</title>
 <link>https://shray77.github.io/vetflu-site/</link>
@@ -146,6 +139,13 @@
 <guid isPermaLink="false">vetflu-2026-12-07-9mdo1k</guid>
 <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
 <description>Восточно-Атлантический: фаза риска сменилась с «умеренное движение» на «активный пролёт». Разложение на 2026-12-07: M 15 · C 0 · Z 42 → канал «Зимовки», MW 1.06 × MB 1 = R 45.</description>
+</item>
+<item>
+<title>В-Атл: активный пролёт → умеренное движение · R 44 (зимовки)</title>
+<link>https://shray77.github.io/vetflu-site/</link>
+<guid isPermaLink="false">vetflu-2026-12-08-1a83xbr</guid>
+<pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+<description>Восточно-Атлантический: фаза риска сменилась с «активный пролёт» на «умеренное движение». Разложение на 2026-12-08: M 15 · C 0 · Z 42 → канал «Зимовки», MW 1.05 × MB 1 = R 44.</description>
 </item>
 </channel>
 </rss>
